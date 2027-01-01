@@ -41,8 +41,7 @@
 ## 📌 Featured work
 
 - **[HUMG-QA](https://github.com/datviet06/HUMG-QA)** — a question-and-answer project for Hanoi University of Mining and Geology.
-
-## 🤝 Connect with me
+- **[Hanoi Temperature Forecasting](https://github.com/datviet06/hanoi-temperature-prediction)** — a machine learning project for analyzing and predicting hourly temperatures across 10 locations in Hanoi using meteorological data and a Streamlit dashboard.
 
 - 📧 **Email:** [datnguyenviet424@gmail.com](mailto:datnguyenviet424@gmail.com)
 - 🐙 **GitHub:** [github.com/datviet06](https://github.com/datviet06)
