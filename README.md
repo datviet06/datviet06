@@ -1,131 +1,56 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=280&section=header&text=✈️%20Dat%20Nguyen%20Viet%20🚀&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20Student%20|%20AI%20Enthusiast%20|%20Analytics%20Explorer&descAlignY=55&descAlign=50" />
+# Hi, I'm Nguyễn Viết Đạt 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile+🌌;Data+Science+Student+📊;AI+%2F+Machine+Learning+Explorer+🤖;Passionate+about+Analytics+and+Visualization+📈" />
+### Data Science Student · Data Analyst / AI Engineer in training
+
+<p>
+  <a href="https://github.com/datviet06">
+    <img src="https://img.shields.io/badge/GitHub-datviet06-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+  <a href="mailto:datnguyenviet424@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-# 🚀 About Me
+## 👨‍💻 About me
 
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+- 🎓 I'm studying **Data Science** at **Hanoi University of Mining and Geology**.
+- 📊 I enjoy turning data into useful insights, dashboards, and practical solutions.
+- 🤖 I'm interested in **Artificial Intelligence**, **Machine Learning**, and **Business Intelligence**.
+- 🌱 I'm currently learning advanced analytics and AI applications for real-world systems.
+- 🎯 My goal is to grow into a professional **Data Analyst / AI Engineer**.
 
-🎓 Data Science student at **Hanoi University of Mining and Geology**
+## 🧰 Toolkit
 
-💡 Interested in:
-- Artificial Intelligence
-- Machine Learning
-- Data Analytics
-- Data Visualization
-- Business Intelligence
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
 
-📊 Experienced with:
-- Python
-- SQL
-- Power BI
-- Excel
-- Dashboard Development
+**Focus areas:** Data analytics · Data visualization · Dashboard development · Machine learning
 
-🧠 Currently learning advanced analytics and AI applications for real-world systems.
+## 📌 Featured work
 
-🌱 Goal: Becoming a professional Data Analyst / AI Engineer.
+- **[HUMG-QA](https://github.com/datviet06/HUMG-QA)** — a question-and-answer project for Hanoi University of Mining and Geology.
 
-<br clear="both">
+## 🤝 Connect with me
 
----
-
-# 🛠️ Tech Stack
-
-<div align="center">
-
-## 💻 Languages
-
-<img src="https://skillicons.dev/icons?i=python,mysql" />
-
-<br><br>
-
-## 📊 Analytics & Visualization
-
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-
-<br><br>
-
-## 🧰 Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-</div>
-
----
-
-
-
-# 📊 GitHub Analytics
-
-
-<div align="center">
-
-<img width="100%" src="https://streak-stats.demolab.com?user=quyenha1225&theme=tokyonight&hide_border=false&border_radius=10" />
-
-</div>
-
----
-
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-  
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
-</picture>
-
-</div>
-
----
-```
-
-```
-
-
-
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="mailto:quyenha419@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/quyenha1225">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
+- 📧 **Email:** [datnguyenviet424@gmail.com](mailto:datnguyenviet424@gmail.com)
+- 🐙 **GitHub:** [github.com/datviet06](https://github.com/datviet06)
 
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=quyenha1225&label=Profile+Views&color=2563EB&style=for-the-badge" />
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-
-### 🌌 Thanks for visiting my profile 🚀
+Thanks for visiting my profile! 🌱
 
 </div>
-```
