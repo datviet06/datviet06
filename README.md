@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Nguyễn Viết Đạt 👋
+# Hi, I'm Nguyen Viet Dat 👋
 
 ### Data Science Student · Data Analyst / AI Engineer in training
 
